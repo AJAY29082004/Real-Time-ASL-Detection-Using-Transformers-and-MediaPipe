@@ -127,16 +127,19 @@ transformers
 
 # Demo
 
-Add screenshots and demo videos here after uploading.
+## Real-Time ASL Detection
 
-Example:
+The system detects ASL alphabets from live webcam input using transformer-based image classification.
 
-```markdown
-![Demo](assets/demo.png)
-```
+![Detection](assets/demo1.png)
 
 ---
 
+## CNN Animation Visualization
+
+Animated neural network visualization showing simulated inference flow.
+
+![CNN](assets/cnn_animation.png)
 # Author
 
 Ajay Kumar
